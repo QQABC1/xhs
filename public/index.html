@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小红书AI助手 MVP</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <h1>📕 小红书AI助手 <small>MVP</small></h1>
+    <nav class="app-tabs">
+      <button class="app-tab active" data-tab="config">⚙️ 配置管理</button>
+      <button class="app-tab" data-tab="search">🔍 搜索发现</button>
+      <button class="app-tab" data-tab="generate">✨ 内容创作</button>
+      <button class="app-tab" data-tab="drafts">📝 草稿箱</button>
+    </nav>
+  </header>
+  <main class="app-main">
+    <section id="tab-config" class="tab-panel active"></section>
+    <section id="tab-search" class="tab-panel"></section>
+    <section id="tab-generate" class="tab-panel"></section>
+    <section id="tab-drafts" class="tab-panel"></section>
+  </main>
+  <div id="toast-container"></div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
